@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Données sensibles
+data/*.xlsx
+data/*.xls
+
+# Fichiers de test (ne pas pousser sur GitHub)
+data/*.csv
+
+# Secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
